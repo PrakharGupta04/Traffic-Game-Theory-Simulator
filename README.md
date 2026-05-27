@@ -127,21 +127,6 @@ A **Q-learning agent** learns to set signal timings:
 | 🤖 RL Controller | Q-learning training, Q-table display |
 | 📚 Concepts & Viva | Theory cards, viva Q&A, demo script |
 
----
-
-## 🎤 Viva Quick-Reference
-
-**Q: What is Nash Equilibrium in routing?**  
-A: A state where all used routes have equal travel time, and no driver can reduce their commute by switching routes.
-
-**Q: Why doesn't Nash minimise total travel time?**  
-A: Drivers ignore the externality they impose on others. Cooperative routing internalises this.
-
-**Q: Explain Braess's Paradox.**  
-A: Adding a shortcut tempts all selfish drivers to use it, overloading the feeder roads and worsening everyone's travel time.
-
-**Q: What is Price of Anarchy?**  
-A: Ratio of system cost under selfish routing to system cost under cooperative routing. Bounded by 4/3 for BPR networks.
 
 ---
 
